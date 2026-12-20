@@ -19,7 +19,6 @@ Run inside Rivals in your executor.
 - Find loader deps. `fetch_cdn_file`. `queue_on_teleport`. `script_key`.
 - Patch. Embed 3 libs. Serve local. Skip token. Kill teleport reload. Add credit.
 - Minify. Test mock. Host raw.
-- Gate lives in loader. Payload runs standalone. Cloud configs still need key.
 
 ## Details
 
