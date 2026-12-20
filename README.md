@@ -9,19 +9,12 @@ No SolixHub license key, PolSec check, or loader session required.
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Xiyaa974/solixhub-rivals/main/SolixHub_Rivals_Premium_Cracked.min.lua"))()
 ```
 
-Fallback loader (tries GitHub raw, then Catbox, then Pastefy chunks):
-
-```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Xiyaa974/solixhub-rivals/main/Loader.lua"))()
-```
-
 Run inside Rivals in your executor.
 
 ## Details
 
-- Credit `xiya974 on discord` in **Settings → Menu → Credits**.
-- `LibraryV2.luau`, `esp.luau`, and `drawinglib.luau` are embedded in the script;
-  no CDN fetch or handshake token is needed for the UI/ESP/drawing modules.
+- Credit `xiya974 on discord` 
+
 - Online Cloud Configs publishing still uses the original `solixhub.com` API and
   needs a real `script_key`; the rest works without one.
 
