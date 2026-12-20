@@ -11,6 +11,16 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Xiyaa974/solixhub-riv
 
 Run inside Rivals in your executor.
 
+## How it works
+
+- Loader checks key. Payload does not.
+- Read loader. See key check. PolSec SDK.
+- Get readable payload. Public dump. Devirtualized. Stubs = bugs.
+- Find loader deps. `fetch_cdn_file`. `queue_on_teleport`. `script_key`.
+- Patch. Embed 3 libs. Serve local. Skip token. Kill teleport reload. Add credit.
+- Minify. Test mock. Host raw.
+- Gate lives in loader. Payload runs standalone. Cloud configs still need key.
+
 ## Details
 
 - Credit `xiya974 on discord` 
