@@ -6,7 +6,7 @@ No SolixHub license key, PolSec check, or loader session required.
 ## Loadstring
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Xiyaa974/solixhub-rivals/main/SolixHub_Rivals_Premium_Cracked.min.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Xiyaa974/solixhub-rivals/main/SolixHub-Rivals.lua"))()
 ```
 
 Run inside Rivals in your executor.
