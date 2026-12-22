@@ -1,7 +1,9 @@
 # SolixHub Rivals Premium — standalone build
 
-Minified standalone build of the Rivals Premium menu (12,883,832 bytes).
+Standalone build of the Rivals Premium menu (12,883,832 bytes).
 No SolixHub license key, PolSec check, or loader session required.
+
+Status: some features still have bugs and aren't fully functional yet.
 
 ## Loadstring
 
